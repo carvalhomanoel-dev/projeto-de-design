@@ -1,4 +1,3 @@
-// Classe que representa cada medicamento do catálogo.
 class Medicamento {
   constructor(nome, categoria, icone, apresentacao, principio, registro, preco, destaque, descricao, id) {
     this.nome = nome;
