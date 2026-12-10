@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FarmaVida Digital | Início</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="brand-mark">✚</span><span>FarmaVida<br><small>Saúde & Bem-Estar</small></span></a>
+    <nav class="nav-links">
+      <a class="active" href="index.html">Início</a>
+      <a href="medicamentos.html">Medicamentos</a>
+      <a href="index.html#sobre">Sobre o projeto</a>
+      <button class="cart-button" onclick="abrirCarrinho()">🛒 Cesta <span id="cart-count">0</span></button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container hero">
+    <div class="hero-copy">
+      <span class="eyebrow">Cuidado completo para você</span>
+      <h1>Sua saúde merece atenção todos os dias!</h1>
+      <p>Encontre medicamentos, vitaminas e produtos para o cuidado diário em um só lugar.</p>
+      <a class="btn" href="medicamentos.html">Conheça os medicamentos →</a>
+    </div>
+    <div class="hero-image"><div class="hero-symbol">✚</div><strong>FarmaVida Digital</strong><span>Saúde e bem-estar</span></div>
+  </section>
+
+  <section class="container section" id="sobre">
+    <h2 class="section-title">Conheça a FarmaVida</h2>
+    <p class="intro">A FarmaVida Digital é um protótipo acadêmico de farmácia online. O projeto apresenta um catálogo organizado de medicamentos, com informações sobre categoria, apresentação, princípio ativo e preço.</p>
+    <div class="benefits">
+      <article class="benefit"><div class="benefit-icon">💊</div><h3>Variedade</h3><p>Produtos organizados por categorias.</p></article>
+      <article class="benefit"><div class="benefit-icon">🔎</div><h3>Fácil pesquisa</h3><p>Encontre produtos pelo nome ou princípio ativo.</p></article>
+      <article class="benefit"><div class="benefit-icon">🧾</div><h3>Informações</h3><p>Consulte os detalhes de cada produto.</p></article>
+      <article class="benefit"><div class="benefit-icon">🛒</div><h3>Carrinho</h3><p>Adicione produtos e veja o total do pedido.</p></article>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2 class="section-title">Categorias de produtos</h2>
+    <div class="category-grid">
+      <a class="category-card" href="medicamentos.html?categoria=Analgésicos">🌡️ <strong>Analgésicos</strong><span>Dores e febre</span></a>
+      <a class="category-card" href="medicamentos.html?categoria=Antigripais">🤧 <strong>Antigripais</strong><span>Gripe e resfriado</span></a>
+      <a class="category-card" href="medicamentos.html?categoria=Vitaminas">🍊 <strong>Vitaminas</strong><span>Vitaminas e imunidade</span></a>
+      <a class="category-card" href="medicamentos.html?categoria=Digestivos">🩺 <strong>Digestivos</strong><span>Saúde digestiva</span></a>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2 class="section-title">Produtos em destaque</h2>
+    <div class="product-grid" id="featured-list"></div>
+    <p class="center"><a class="btn" href="medicamentos.html">Ver catálogo completo →</a></p>
+  </section>
+</main>
+
+<footer class="site-footer"><div class="container">✚ FarmaVida Digital — Protótipo Acadêmico de Design Web.</div></footer>
+
+<div class="overlay" id="overlay" onclick="fecharCarrinho()"></div>
+<aside class="cart-drawer" id="cart-drawer">
+  <div class="cart-header"><h2>Sua cesta</h2><button class="close-button" onclick="fecharCarrinho()">✕</button></div>
+  <div id="cart-items" class="cart-items"></div>
+  <div class="cart-footer"><strong>Total: <span id="cart-total">R$ 0,00</span></strong><button class="btn full" onclick="finalizarPedido()">Finalizar pedido</button></div>
+</aside>
+<script src="script.js"></script>
+<script>window.addEventListener("load", mostrarDestaques);</script>
+</body>
+</html>
